@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "title": "Go并发最佳实践",
+    "author": "张工",
+    "category": "技术",
+    "url": "http://wiki/go-concurrency",
+    "created_at": "2026-05-30T14:22:42.841637+08:00",
+    "status": "approved",
+    "review_history": [
+      {
+        "reviewer": "李工",
+        "score": 8,
+        "status": "approved",
+        "comment": "写得很好",
+        "reviewed_at": "2026-05-30T14:22:43.358185+08:00"
+      },
+      {
+        "reviewer": "刘工",
+        "score": 1,
+        "status": "rejected",
+        "comment": "评分测试",
+        "reviewed_at": "2026-05-30T14:23:07.549355+08:00"
+      },
+      {
+        "reviewer": "刘工",
+        "score": 10,
+        "status": "approved",
+        "comment": "评分测试",
+        "reviewed_at": "2026-05-30T14:23:07.603942+08:00"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Python数据分析入门",
+    "author": "王工",
+    "category": "技术",
+    "url": "http://wiki/python-data",
+    "created_at": "2026-05-30T14:22:43.238298+08:00",
+    "status": "approved",
+    "review_history": [
+      {
+        "reviewer": "张工",
+        "score": 5,
+        "status": "needs-revision",
+        "comment": "示例代码需要补充",
+        "reviewed_at": "2026-05-30T14:22:43.468413+08:00"
+      },
+      {
+        "reviewer": "李工",
+        "score": 9,
+        "status": "approved",
+        "comment": "修改后质量很好",
+        "reviewed_at": "2026-05-30T14:22:43.549841+08:00"
+      }
+    ]
+  }
+]
